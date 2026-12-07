@@ -1,16 +1,6 @@
 <div align="center">
 
-# ♟️ Obsidian Chess Engine
-### *A Fast, Classical Search-Driven Chess Engine*
-
-[![Language](https://img.shields.io/badge/Language-C%2B%2B20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Protocol](https://img.shields.io/badge/Protocol-UCI-2EA44F?style=for-the-badge)](https://www.shredderchess.com/chess-info/features/uci-universal-chess-interface.html)
-[![Build](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)]()
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-
-*An engine built from the ground up using **Negamax with Alpha-Beta Pruning**, **Iterative Deepening**, and **Quiescence Search** to calculate deep tactical lines without falling victim to the horizon effect.*
-
-[Features](#-core-architecture) • [Search Pipeline](#-search-pipeline) • [Quick Start](#-quick-start) • [Benchmarks](#-benchmarks) • [Roadmap](#-roadmap)
+CLASSIC CHESS ENGINE
 
 </div>
 
