@@ -35,21 +35,6 @@ Every search cycle follows a structured feedback loop where shallow iterations i
 ## 🚀 Quick Start
 
 ### Prerequisites
-* A modern C++ compiler (`GCC 11+`, `Clang 14+`, or `MSVC`)
-* `CMake 3.16+` (or `Make`)
-* Any UCI-compatible GUI *(Arena, CuteChess, BanksiaGUI, or Lichess Bot)*
-
-### Build & Run
-
-```bash
-# 1. Clone the repository
-git clone [https://github.com/yourusername/obsidian-chess.git](https://github.com/yourusername/obsidian-chess.git)
-cd obsidian-chess
-
-# 2. Compile with aggressive optimizations
-mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make -j$(nproc)
-
-# 3. Launch the UCI interface
-./obsidian
+* A modern python interpretor 
+* chess library
+* Any terminal
