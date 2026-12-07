@@ -12,12 +12,6 @@
 # ♟️ HIGHERENGINE
 ### **A High-Speed, Terminal-Based Python Chess Engine**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
-![UI](https://img.shields.io/badge/Interface-Terminal%20CLI-1E1E1E?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Search](https://img.shields.io/badge/Search-Alpha--Beta%20%2B%20Q--Search-FF4B4B?style=for-the-badge)
-![Deepening](https://img.shields.io/badge/Loop-Iterative%20Deepening-FF9800?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-00C853?style=for-the-badge)
-
 **HigherEngine** is a pure-Python, terminal-based chess engine powered by **Minimax with Alpha-Beta Pruning**, **Iterative Deepening**, and **Quiescence Search**—built to calculate sharp tactical lines and render a rich, colored chessboard straight in your command line.
 
 [Core Architecture](#-core-architecture) • [Search Pipeline](#-search-pipeline) • [Terminal Preview](#-terminal-preview) • [Quick Start](#-quick-start) • [Performance](#-performance--benchmarks) • [Roadmap](#-roadmap)
